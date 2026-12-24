@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-particles.svg" width="100%" alt="Shashwat Trigunayat — Live Terminal Dossier" />
+  <img src="./assets/ravana-particles.svg" width="100%" alt="Shashwat Trigunayat — Pure Particle Portrait Terminal" />
 </div>
 
 <p align="center">
