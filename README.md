@@ -20,12 +20,9 @@
 
 ---
 
-### &#9670; About Me
-
-I build **end-to-end systems that solve real operational problems** — from **AI-native products & MCP agents** to **real-time collaborative IDEs, serverless AWS logistics, CUDA GPU graph algorithms, and hardware-linked telemetry**.
-
-- **Core philosophy:** Ship verifiable systems, not mockups — evidence-backed outputs, deterministic solvers, clean architectures, and measurable impact.
-- **Currently building:** AI copilots, Model Context Protocol (MCP) integrations, and high-throughput web & cloud platforms at **NIT Raipur**.
+<div align="center">
+  <img src="./assets/neofetch.svg" width="100%" alt="Shashwat Trigunayat Neofetch ASCII Profile" />
+</div>
 
 ---
 
