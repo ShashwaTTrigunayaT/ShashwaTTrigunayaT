@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="195" viewBox="0 0 980 195" role="img" aria-label="Shashwat Trigunayat Engineering Pillars">
+  <defs>
+    <linearGradient id="cardbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#11141d"/>
+      <stop offset="100%" stop-color="#0b0d13"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .lbl { font-family: 'Cascadia Mono', 'Fira Code', Consolas, monospace; font-size: 10.5px; fill: #c8a258; letter-spacing: 1.4px; font-weight: 700; }
+    .ttl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; fill: #f5f5f7; font-weight: 600; }
+    .txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; fill: #8b949e; }
+    .tag { font-family: 'Cascadia Mono', Consolas, monospace; font-size: 10.5px; fill: #c9d1d9; }
+    .dot { fill: #c8a258; animation: pulse 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Card 1 -->
+  <rect x="2" y="8" width="232" height="178" rx="12" fill="url(#cardbg)" stroke="#232734" stroke-width="1.2"/>
+  <circle cx="22" cy="30" r="3.5" class="dot" style="animation-delay:0s"/>
+  <text x="34" y="33.5" class="lbl">01 · AI &amp; AGENTS</text>
+  <text x="20" y="64" class="ttl">Applied AI &amp; MCP</text>
+  <text x="20" y="88" class="txt">Multi-agent orchestration,</text>
+  <text x="20" y="106" class="txt">semantic reranking &amp; grounded</text>
+  <text x="20" y="124" class="txt">evidence-backed copilots.</text>
+  <line x1="20" y1="142" x2="214" y2="142" stroke="#1e222e"/>
+  <text x="20" y="164" class="tag">SquadTreat · Parakh · NeuroPilot</text>
+
+  <!-- Card 2 -->
+  <rect x="250" y="8" width="232" height="178" rx="12" fill="url(#cardbg)" stroke="#232734" stroke-width="1.2"/>
+  <circle cx="270" cy="30" r="3.5" class="dot" style="animation-delay:0.6s"/>
+  <text x="282" y="33.5" class="lbl">02 · DISTRIBUTED</text>
+  <text x="268" y="64" class="ttl">Real-Time &amp; Cloud</text>
+  <text x="268" y="88" class="txt">CRDT sync, Redis Pub/Sub,</text>
+  <text x="268" y="106" class="txt">Docker execution sandboxes,</text>
+  <text x="268" y="124" class="txt">AWS serverless &amp; WebSockets.</text>
+  <line x1="268" y1="142" x2="462" y2="142" stroke="#1e222e"/>
+  <text x="268" y="164" class="tag">AetherStudio · Blanket Run</text>
+
+  <!-- Card 3 -->
+  <rect x="498" y="8" width="232" height="178" rx="12" fill="url(#cardbg)" stroke="#232734" stroke-width="1.2"/>
+  <circle cx="518" cy="30" r="3.5" class="dot" style="animation-delay:1.2s"/>
+  <text x="530" y="33.5" class="lbl">03 · COMPUTE</text>
+  <text x="516" y="64" class="ttl">GPU &amp; Algorithms</text>
+  <text x="516" y="88" class="txt">CUDA C++ graph kernels on</text>
+  <text x="516" y="106" class="txt">L40S GPUs, min-cost flow,</text>
+  <text x="516" y="124" class="txt">knapsack &amp; statistical rigor.</text>
+  <line x1="516" y1="142" x2="710" y2="142" stroke="#1e222e"/>
+  <text x="516" y="164" class="tag">DynamicSCC · Olist Analysis</text>
+
+  <!-- Card 4 -->
+  <rect x="746" y="8" width="232" height="178" rx="12" fill="url(#cardbg)" stroke="#232734" stroke-width="1.2"/>
+  <circle cx="766" cy="30" r="3.5" class="dot" style="animation-delay:1.8s"/>
+  <text x="778" y="33.5" class="lbl">04 · INTERFACES</text>
+  <text x="764" y="64" class="ttl">3D, Geo &amp; Hardware</text>
+  <text x="764" y="88" class="txt">MapLibre + deck.gl 3D sims,</text>
+  <text x="764" y="106" class="txt">React Three Fiber twins &amp;</text>
+  <text x="764" y="124" class="txt">ESP32 biometric UART streams.</text>
+  <line x1="764" y1="142" x2="958" y2="142" stroke="#1e222e"/>
+  <text x="764" y="164" class="tag">BIOSTREAM · AIRCUE</text>
+</svg>
