@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/neofetch.svg?v=5" width="100%" alt="Shashwat Trigunayat — Live Terminal Dossier" />
+  <img src="./assets/hero-particles.svg" width="100%" alt="Shashwat Trigunayat — Live Terminal Dossier" />
 </div>
 
 <p align="center">
